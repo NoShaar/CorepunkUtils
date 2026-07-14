@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; img-src 'self' data: https://unpkg.com https://d2fwno52vggyhx.cloudfront.net; connect-src 'self';" />
+    <title>Prison Island Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="anonymous" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked">
+    <main class="map-shell">
+        <div id="map" role="application" aria-label="Mapa da Ilha da Prisão"></div>
+
+        <div class="map-vignette" aria-hidden="true"></div>
+
+        <div class="map-title">
+            <strong>Prison Island</strong>
+        </div>
+
+        <div class="map-actions" aria-label="Controles do mapa">
+            <button id="zoomIn" type="button" title="Aproximar">+</button>
+            <button id="zoomOut" type="button" title="Afastar">−</button>
+            <button id="fitMap" type="button" title="Mostrar mapa inteiro">⌖</button>
+            <button id="findMe" type="button" title="Centralizar posição manual">●</button>
+        </div>
+
+        <div class="map-help">DOIS CLIQUES PARA MARCAR SUA POSIÇÃO</div>
+
+        <a class="attribution"
+           href="https://corepunk.help/tools/prison-island-map"
+           tabindex="-1">MAP DATA · COREPUNK.HELP</a>
+
+        <div id="loading" class="loading">
+            <div class="loading__pulse"></div>
+            <span>CARREGANDO MAPA</span>
+        </div>
+
+        <div id="error" class="error" hidden>
+            <strong>MAPA INDISPONÍVEL</strong>
+            <span>Verifique sua conexão com a internet.</span>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="anonymous"></script>
+    <script src="map.js"></script>
+</body>
+</html>
