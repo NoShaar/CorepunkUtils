@@ -2,6 +2,7 @@ namespace CorepunkNavigator.Models;
 
 public sealed class AppSettings
 {
+    public bool HasCompletedFirstRun { get; set; }
     public bool OverlayEnabled { get; set; }
     public bool AutoShowWithCorepunk { get; set; }
     public bool OverlayLocked { get; set; } = true;

@@ -68,6 +68,15 @@ public partial class MainWindow : Window
         UpdateGameState();
         ApplyOverlayVisibility();
         UpdateButtons();
+
+        if (!_settings.HasCompletedFirstRun)
+        {
+            _settings.HasCompletedFirstRun = true;
+            _settingsService.Save(_settings);
+            Dispatcher.BeginInvoke(
+                DispatcherPriority.ApplicationIdle,
+                new Action(ShowSettings));
+        }
     }
 
     private void LoadSettingsIntoUi()

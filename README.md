@@ -4,7 +4,7 @@ Minimapa externo e não oficial da Ilha da Prisão para Corepunk. O aplicativo e
 
 > [Baixar a versão mais recente](https://github.com/NoShaar/CorepunkUtils/releases/latest)
 >
-> Se você quer apenas usar o aplicativo, abra o link acima e baixe `CorepunkNavigator-v1.0.0-win-x64.zip` na seção **Assets**. Não é necessário baixar o código-fonte nem executar comandos.
+> Se você quer apenas usar o aplicativo, abra o link acima e baixe o arquivo `CorepunkNavigator-vX.Y.Z-win-x64.zip` da versão mais recente na seção **Assets**. Não é necessário baixar o código-fonte nem executar comandos.
 
 ## Recursos
 
@@ -27,7 +27,7 @@ Minimapa externo e não oficial da Ilha da Prisão para Corepunk. O aplicativo e
 ### Como instalar
 
 1. Abra a página da [versão mais recente](https://github.com/NoShaar/CorepunkUtils/releases/latest).
-2. Em **Assets**, baixe `CorepunkNavigator-v1.0.0-win-x64.zip`.
+2. Em **Assets**, baixe `CorepunkNavigator-vX.Y.Z-win-x64.zip`, sempre escolhendo a versão mais recente.
 3. Extraia todo o conteúdo do ZIP para uma pasta de sua escolha.
 4. Mantenha `CorepunkNavigator.exe` e a pasta `Assets` juntos.
 5. Execute `CorepunkNavigator.exe`.
@@ -38,7 +38,7 @@ O executável ainda não possui assinatura digital. Por isso, o Windows SmartScr
 
 ## Como usar
 
-1. Abra o Corepunk Navigator. O ícone ficará na área de notificação, junto aos ícones ocultos do Windows.
+1. Abra o Corepunk Navigator. Na primeira execução, o painel de configuração será apresentado uma vez. Nas próximas, o aplicativo iniciará na área de notificação, junto aos ícones ocultos do Windows.
 2. Clique com o botão direito no ícone para abrir o menu, mostrar ou ocultar o minimapa ou encerrar o aplicativo.
 3. Use a engrenagem ao lado do minimapa para abrir as configurações.
 4. Use o lápis para entrar no modo de edição. Nesse modo, você pode mover e redimensionar o overlay.
@@ -103,6 +103,7 @@ dotnet publish .\CorepunkNavigator.csproj `
   -r win-x64 `
   --self-contained true `
   -p:PublishSingleFile=true `
+  -p:IncludeNativeLibrariesForSelfExtract=true `
   -o .\publish\win-x64
 ```
 
